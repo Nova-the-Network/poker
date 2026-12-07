@@ -4,10 +4,10 @@ Projet de poker en ligne développé par Nova-the-Network.
 
 ## 📊 Statistiques du projet
 
-- **Dernière mise à jour** : 2026-12-06
+- **Dernière mise à jour** : 2026-12-07
 - **Version** : 1.0.0
-- **Nombre de commits** : 169
-- **Taille du dépôt** : 249 Ko
+- **Nombre de commits** : 170
+- **Taille du dépôt** : 191 Ko
 
 ## 🎯 Fonctionnalités
 
